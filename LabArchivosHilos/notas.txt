@@ -1,0 +1,6 @@
+Ana: 18
+Luis: 9
+Begoña: 20
+José: 10
+Martín: 14
+Iñaki: 7

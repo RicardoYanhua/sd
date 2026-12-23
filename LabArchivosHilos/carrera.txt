@@ -1,0 +1,25 @@
+===== Carrera del 21/12/2026 13:22:47 =====
+1º lugar: Letras
+2º lugar: Vocales
+3º lugar: Números
+Eventos:
+¡Salida!
+Letras   -> A
+Vocales  -> a
+Letras   -> B
+Números  -> 1
+Vocales  -> e
+Letras   -> C
+Vocales  -> i
+Letras   -> D
+Números  -> 2
+Vocales  -> o
+Letras   -> E
+   *** Letras llegó en el puesto 1 ***
+Vocales  -> u
+   *** Vocales llegó en el puesto 2 ***
+Números  -> 3
+Números  -> 4
+Números  -> 5
+   *** Números llegó en el puesto 3 ***
+

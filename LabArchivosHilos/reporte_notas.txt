@@ -1,0 +1,12 @@
+===== REPORTE DE NOTAS =====
+Ana        18  Aprobado
+Luis        9  Desaprobado
+Begoña     20  Aprobado
+José       10  Desaprobado
+Martín     14  Aprobado
+Iñaki       7  Desaprobado
+----------------------------
+Promedio: 13.00
+Mayor:    Begoña (20)
+Menor:    Iñaki (7)
+Aprobados: 3 de 6
